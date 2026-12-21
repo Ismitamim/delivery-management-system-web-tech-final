@@ -1,0 +1,6 @@
+# user-uploaded profile pictures (keep the folder and its .htaccess)
+uploads/*
+!uploads/.htaccess
+.vscode/
+.DS_Store
+Thumbs.db
