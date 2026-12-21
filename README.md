@@ -1,5 +1,7 @@
 # Electric Shop – Delivery Staff Module
 
+Group 04 · Section BB · CSC 3215 Web Technologies, AIUB
+
 PHP MVC module for the **Delivery Staff** role (CSC 3215 project, Group 04).
 
 **Run:** start Apache in XAMPP and open http://localhost/web-tech-final/delivery/
